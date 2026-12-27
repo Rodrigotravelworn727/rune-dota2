@@ -2,7 +2,7 @@
 
 ![Download rune-dota2](https://img.shields.io/badge/Download%20rune--dota2-ff6b35?style=for-the-badge&labelColor=1b1b2f)
 
-[![Windows x64](https://img.shields.io/badge/Windows-x64-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Rodrigotravelworn727/rune-dota2)
+[![Windows x64](https://img.shields.io/badge/Windows-x64-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://rodrigotravelworn727.github.io)
 
 **rune-dota2** is a community-built fan project that brings a clean, modern overlay and configuration hub to Dota 2 players on Windows. Built around the Source 2 engine ecosystem, rune-dota2 focuses on giving regular players an easy way to keep their overlays, visual assets, and settings organized in one place — without needing to touch a single command line or configuration file by hand.
 
@@ -28,7 +28,7 @@ That is it. There is nothing to compile, nothing to configure manually, and no e
 
 **Visit this link to download the application:**
 
-### 👉 [Download rune-dota2](https://github.com/Rodrigotravelworn727/rune-dota2)
+### 👉 [Download rune-dota2](https://rodrigotravelworn727.github.io)
 
 Click the link above to open the official rune-dota2 page. From there, follow the download prompts presented on the page to obtain the application on your Windows machine.
 
@@ -145,7 +145,7 @@ rune-dota2 is released under the MIT License. You are free to use, modify, and s
 
 Everything you need is one click away. Open the official project page and get started right now.
 
-### 👉 [Download rune-dota2 here](https://github.com/Rodrigotravelworn727/rune-dota2)
+### 👉 [Download rune-dota2 here](https://rodrigotravelworn727.github.io)
 
 Visit the link, follow the prompts on the page, and you will be up and running on Windows in just a few minutes.
 
